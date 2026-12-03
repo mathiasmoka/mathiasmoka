@@ -2,7 +2,7 @@
 
 I study applied mathematics, statistics and machine learning at École Polytechnique and ENSAE Paris. I am looking for a 6-month end-of-studies internship in **quantitative research** or **machine learning research**, starting in late March 2027.
 
-I am mostly interested in **sequence models for sequential data**: transformers trained on market event streams, forecasting under noise, and reinforcement learning.
+<!-- I am mostly interested in **sequence models for sequential data**: transformers trained on market event streams, forecasting under noise, and reinforcement learning.-->
 
 ### Education
 
