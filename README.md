@@ -12,10 +12,13 @@ I study applied mathematics, statistics and machine learning at École Polytechn
 
 ### Competitions and awards
 
-* **1st place out of 80 teams, Hi! PARIS Hickathon** (2026, Best Score Award sponsored by TotalEnergies): label-free valence/arousal prediction on 1.2M parliamentary speeches. Latent targets built from 214 noisy measures, distilled into text networks trained from scratch on 8 GPUs; out-of-sample correlation of 0.91/0.98.
-* **2nd place, Millennium Trading Challenge** (2026): on-site, 3-round Python algorithmic trading competition across different market regimes.
-* **4th place, Hudson River Trading hackathon** (2026): systematic strategy built on NLP signals from financial news headlines.
-* **Excellence Scholarship**, École Polytechnique Foundation (2026): merit-based award.
+* 🥇 **1st place out of 700, ENS-SNCF Data Challenge** (Dec 2026): near-real-time forecast of platform waiting times for SNCF Transilien, predicting the gap between scheduled and actual waits two stops ahead.
+* 🥇 **1st place out of 80 teams, Hi! PARIS Hickathon** (Nov 2026, Best Score Award sponsored by TotalEnergies): label-free valence/arousal prediction on 1.2M parliamentary speeches. Latent targets built from 214 noisy measures, distilled into text networks trained from scratch on 8 GPUs; out-of-sample correlation of 0.91/0.98.
+* 🥇 **1st place, ENS-Raidium Data Challenge** (Dec 2026): segmentation of anatomical structures and tumours on CT scans with partial or missing labels.
+* 🥈 **2nd place, Millennium Trading Challenge** (Nov 2026): on-site, 3-round Python algorithmic trading competition across different market regimes.
+* 🥉 **3rd place, ENS-HrFlow.ai Data Challenge** (Dec 2026): behavioral job recommendation with online machine learning, ranking the next jobs a candidate will view or apply to.
+* 🏅 **4th place, Hudson River Trading hackathon** (Oct 2026): systematic strategy built on NLP signals from financial news headlines.
+* 🎓 **Excellence Scholarship**, École Polytechnique Foundation (Sep 2026): merit-based award.
 
 ### Experience and research
 
